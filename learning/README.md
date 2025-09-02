@@ -1,4 +1,11 @@
-## Localhost installation
+# Prompt reinforcement learning
+
+Trying to find best prompt to remove PHI from medical records. 
+Checking the similarity between original and anonymized text to make sure the clinical content is preserved.
+Writes output to DB.
+
+## How to run it
+
 ### python libs
 ```
 python3 -m venv venv
