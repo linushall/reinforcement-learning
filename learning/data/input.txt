@@ -1,0 +1,64 @@
+Mount East Medical Center
+Department of Internal Medicine
+1234 Lexington Avenue, New York, NY 10029
+Phone: (212) 555-3948  Fax: (212) 555-3950
+
+Patient Name: Johnathan Doe
+MRN: 00458923
+DOB: 11/04/1982
+Date of Service: 08/28/2025
+Attending Physician: Dr. Emily Carter, MD
+Referring Physician: Dr. Robert Lin, MD
+
+HISTORY OF PRESENT ILLNESS
+The patient is a 43-year-old male who presented to the Emergency Department with complaints of intermittent chest pain for the past two days. Pain is described as pressure-like, localized to the substernal region, radiating to the left arm, associated with mild shortness of breath. No prior similar episodes reported.
+
+PAST MEDICAL HISTORY
+Hypertension (diagnosed 2016)
+Hyperlipidemia (diagnosed 2020)
+No history of diabetes, stroke, or myocardial infarction
+
+MEDICATIONS
+Lisinopril 10 mg daily
+Atorvastatin 20 mg nightly
+
+ALLERGIES
+NKDA (No Known Drug Allergies)
+
+SOCIAL HISTORY
+Non-smoker, occasional alcohol use
+Works as an accountant, lives with spouse
+
+PHYSICAL EXAMINATION
+Vital Signs: BP 146/92 mmHg, HR 92 bpm, Temp 98.7F, RR 18/min, SpO2 97% on room air
+General: Alert, oriented, in no acute distress
+Cardiac: Regular rhythm, no murmurs, rubs, or gallops
+Lungs: Clear to auscultation bilaterally
+Abdomen: Soft, non-tender, no hepatosplenomegaly
+Extremities: No edema, pulses 2+ bilaterally
+
+LABORATORY RESULTS
+CBC: WNL
+CMP: WNL
+Troponin I: <0.01 ng/mL (normal)
+Lipid Panel: LDL 152 mg/dL, HDL 38 mg/dL
+
+IMAGING
+EKG: Normal sinus rhythm, no ST-T changes
+Chest X-ray: Clear lung fields, no cardiomegaly
+
+ASSESSMENT
+43-year-old male with history of hypertension and hyperlipidemia, presenting with atypical chest pain. Cardiac workup negative for acute coronary syndrome. Elevated LDL noted.
+
+PLAN
+1. Admit to observation unit for cardiac monitoring overnight.
+2. Continue home medications.
+3. Initiate aspirin 81 mg daily.
+4. Schedule outpatient stress test within 1 week.
+5. Counsel patient on diet and lifestyle modifications.
+6. Discharge if stable in 24 hours.
+
+Signed:
+Emily Carter, MD
+Attending Physician, Internal Medicine
+Mount East Medical Center

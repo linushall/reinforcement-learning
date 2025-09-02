@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: rl_user
+      POSTGRES_PASSWORD: rl_password
+      POSTGRES_DB: rl_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./db-init:/docker-entrypoint-initdb.d
+volumes:
+  postgres_data:
+    driver: local
